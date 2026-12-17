@@ -11,7 +11,7 @@
 # -----------------------------------------------------------------------
 
 - date: 2026-12-18
-  text: 'Our paper "[Less Tuning, Better Planning: Simplifying Offline Model-Based Planning](https://openreview.net/forum?id=su2U0XecdI)" (SHARP) is accepted to ICLR 2027.'
+  text: 'Our paper "[Less Tuning, Better Planning: Simplifying Offline Reinforcement Learning via Planning](https://openreview.net/forum?id=su2U0XecdI)" (SHARP) is accepted to ICLR 2027.'
 
 - date: 2026-07-26
   text: 'We are organizing the [*PTA: From Pretrained Representations to Acting Agents*](https://ptaworkshop.github.io/) workshop at [NeurIPS 2026](https://nips.cc/).'
