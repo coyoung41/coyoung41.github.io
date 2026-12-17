@@ -41,7 +41,13 @@
         {% if post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.collection == 'publications' %}
-          <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+          {% if include.compact_venue and post.venue_short %}
+            {% assign shown_venue = post.venue_short %}
+          {% else %}
+            {% assign shown_venue = post.venue %}
+          {% endif %}
+          {% assign shown_year = post.date | default: "1900-01-01" | date: "%Y" %}
+          <p>Published in <i>{{ shown_venue }}</i>{% unless shown_venue contains shown_year %}, {{ shown_year }}{% endunless %}</p>
         {% elsif post.date %}
          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}

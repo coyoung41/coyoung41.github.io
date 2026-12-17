@@ -24,5 +24,5 @@ Hi, I'm Co Yong, a PhD student in the Data Science Degree Program at National Ta
 
 {% assign sorted_pubs = site.publications | sort: "date" | reverse %}
 {% for post in sorted_pubs %}
-  {% include archive-single.html %}
+  {% include archive-single.html compact_venue=true %}
 {% endfor %}
